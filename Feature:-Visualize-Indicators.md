@@ -26,6 +26,7 @@ The chart object has a data property inside of it, which looks like this:
 ``` javascript
 Object subChart:{
   title:"Stoch RSI",
+  name:"stochRSI",
   datasets:[{...Object dataset}]
 }
 ```
@@ -41,5 +42,8 @@ Object dataset:{
 }
 ```
 #### Properties
-`type` : 
+
+- `type` : One of a set of compatible D3 graph types
+- `name` : The name/identifier of the dataset
+- `range` : Array of min/max values ie. `[0,100]`, or for auto-scale set to `false`
 
