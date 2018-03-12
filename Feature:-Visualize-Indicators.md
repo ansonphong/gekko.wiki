@@ -13,25 +13,33 @@ The chart object has a data property inside of it, which looks like this:
 }
 ```
 
-The `indicatorResults` object contains the following structure:
 
+### IndicatorResults Object
 ``` javascript
 {
   main:[{...Object dataset}], // contains indicators which are drawn on the main chart
   subCharts:[{...Object subChart}] // contains sub charts which are drawn below in lister order
 }
+```
 
+### SubChart Object
+``` javascript
 Object subChart:{
   title:"Stoch RSI",
   datasets:[{...Object dataset}]
 }
+```
 
+### Dataset Object
+``` javascript
 Object dataset:{
   type:"bars",
   name:"histogram",
-  range:{},
+  range:[],
   colors:[],
   data:[{...Object datapoint}]
 }
 ```
+#### Properties
+`type` : 
 
