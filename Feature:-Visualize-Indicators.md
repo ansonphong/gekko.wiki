@@ -1,4 +1,4 @@
-> In development specification for the development of the feature to visualize indicators while backtesting in Gekko
+> [In development] specification for the development of the feature to visualize indicators while backtesting in Gekko
 
 
 In the Vue frontend application, there is a chart data model at:
