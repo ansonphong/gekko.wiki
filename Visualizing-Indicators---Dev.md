@@ -18,15 +18,15 @@ The `indicatorResults` object contains the following structure:
 ``` javascript
 {
   main:[{...indicatorData}], // contains indicators which are drawn on the main chart
-  subCharts:[{...subChart}] // contains sub charts which are drawn below in lister order
+  subCharts:[{...Object subChart}] // contains sub charts which are drawn below in lister order
 }
 
-subChart:{
+Object subChart:{
   title:"Stoch RSI",
-  datasets:[{...dataset}]
+  datasets:[{...Object dataset}]
 }
 
-dataset:{
+Object dataset:{
   type:"bars",
   name:"histogram",
   range:{},
