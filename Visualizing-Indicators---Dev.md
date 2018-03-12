@@ -17,7 +17,7 @@ The `indicatorResults` object contains the following structure:
 
 ``` javascript
 {
-  main:[{...indicatorData}], // contains indicators which are drawn on the main chart
+  main:[{...Object dataset}], // contains indicators which are drawn on the main chart
   subCharts:[{...Object subChart}] // contains sub charts which are drawn below in lister order
 }
 
