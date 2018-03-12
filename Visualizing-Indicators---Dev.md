@@ -31,7 +31,7 @@ Object dataset:{
   name:"histogram",
   range:{},
   colors:[],
-  data:[{...data_point}]
+  data:[{...datapoint}]
 }
 ```
 
