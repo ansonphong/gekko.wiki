@@ -22,6 +22,14 @@ In the case where default settings are to be used, just a true boolean will enab
 this.addIndicator("myRSI","RSI",{Object config},{Boolean enableVisualization})
 ```
 
+The default properties of the visualization, such as `color`, `lineWidth`, `range`, etc, can be over-written from within the strategy when creating the indicator.
+``` javascript
+this.addIndicator("myRSI","RSI",{interval:14},{
+    histogram:{
+        colors:["#00ff00","#ff0000"]
+    }
+})
+```
 
 
 ## Data Model
