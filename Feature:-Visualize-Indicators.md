@@ -1,5 +1,15 @@
 > [In development] specification for the development of the feature to visualize indicators while backtesting in Gekko
 
+## Objectives
+To create an implementation robust enough so that data visualizations can be implemented in indicators, as well as from the strategy optionally, as well as default support for plain `result.result` values in indicators where it has not been implemented.
+
+## Implementation
+
+
+
+
+
+## Data Model
 
 In the Vue frontend application, there is a chart data model at:
 `Root > App > Backtester > Result > ResultSummary > Chart`
