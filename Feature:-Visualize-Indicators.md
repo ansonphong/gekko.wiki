@@ -96,8 +96,8 @@ The chart object has a data property inside of it, which looks like this:
 ### Visualizations Object
 ``` javascript
 {
-  main:[{...Object dataset}], // contains indicators which are drawn on the main chart
-  subCharts:[{...Object subChart}] // contains sub charts which are drawn below in lister order
+  primary:[{...Object dataset}], // contains indicators which are drawn on the main chart
+  subgraph:[{...Object subChart}] // contains sub charts which are drawn below in lister order
 }
 ```
 
