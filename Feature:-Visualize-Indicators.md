@@ -24,7 +24,7 @@ this.addIndicator("myRSI","RSI",{Object config},{Boolean enableVisualization})
 
 The default properties of the visualization, such as `color`, `lineWidth`, `range`, etc, can be over-written from within the strategy when creating the indicator.
 ``` javascript
-this.addIndicator("myRSI","RSI",{interval:14},{
+this.addIndicator("myPPO","PPO",{Object config},{
     histogram:{
         colors:["#00ff00","#ff0000"]
     }
