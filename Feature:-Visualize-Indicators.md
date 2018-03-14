@@ -1,7 +1,11 @@
 > [In development] specification for the development of the feature to visualize indicators while backtesting in Gekko
 
 ## Objectives
-To create an implementation robust enough so that data visualizations can be implemented in indicators, as well as from the strategy optionally, as well as default support for plain `result.result` values in indicators where it has not been implemented.
+Create a feature to visualize market indicators which is robust enough so that:
+- data visualizations can be implemented in indicators
+- data visualizations can be implimented from within a strategy
+- default support for plain `result.result` values in indicators where it has not been implemented
+- graphs can include multiple datasets and styles which are able to be overwritten by the strategy
 
 ## Implementation
 
