@@ -106,6 +106,7 @@ The chart object has a data property inside of it, which looks like this:
 Object subChart:{
   title:"Stoch RSI",
   name:"stochRSI",
+  height: 200,
   datasets:[{...Object dataset}]
 }
 ```
