@@ -10,7 +10,7 @@ Create a feature to visualize market indicators which is robust enough so that:
 
 ## Implementation
 
-### Enable from within Strategy
+### Enable Visualize Indicator from Strategy
 When adding an indicator inside a strategy, the visualization properties can be passed into the `addIndicator` method.
 
 ``` javascript
@@ -22,15 +22,57 @@ In the case where default settings are to be used, just a true boolean will enab
 this.addIndicator("myRSI","RSI",{Object config},{Boolean enableVisualization})
 ```
 
-The default properties of the visualization, such as `color`, `lineWidth`, `range`, etc, can be over-written from within the strategy when creating the indicator.
+The default properties of the visualization, such as `height`, `color`, `lineWidth`, `range`, etc, can be over-written from within the strategy when creating the indicator.
 ``` javascript
 this.addIndicator("myPPO","PPO",{Object config},{
+    height:200,
     histogram:{
         colors:["#00ff00","#ff0000"]
     }
 })
 ```
 
+### Implement Visualization in Indicator
+Support for default `result.result` values can be added for all indicators, though more sophisticated indicators can optionally implement a visualization which includes multiple datasets drawn in different styles on the same graph.
+
+Inside the `constructor` method of the indicator, the visualization and datasets are defined:
+``` javascript
+this.viz = new Visualization({
+	location: "subgraph", // subgraph / primary
+	title: "PPO"
+})
+this.viz.addDataset({
+	name:"histogram",
+	type:"bars",
+	range:[100,0],
+	colors:["#00ff00","#ff0000"]
+})
+this.viz.addDataset({
+	name:"long",
+	type:"line",
+	range:false,
+})
+this.viz.addDataset({
+	name:"short",
+	type:"line",
+	range:false,
+})
+```
+
+Then in the `update` method of the indicator, the datapoints are added. Values are automatically mapped to the simulated time of the current tick.
+
+``` javascript
+this.viz.addDatapoint("histogram",{
+	result:0, // value to chart
+	color:0 // color index
+})
+this.viz.addDatapoint("long",{
+	result:0
+})
+this.viz.addDatapoint("short",{
+	result:0
+})
+```
 
 ## Data Model
 
