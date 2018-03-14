@@ -97,13 +97,13 @@ The chart object has a data property inside of it, which looks like this:
 ``` javascript
 {
   primary:[{...Object dataset}], // contains indicators which are drawn on the main chart
-  subgraph:[{...Object subChart}] // contains sub charts which are drawn below in lister order
+  subgraph:[{...Object subgraph}] // contains sub charts which are drawn below in lister order
 }
 ```
 
-### SubChart Object
+### Subgraph Object
 ``` javascript
-Object subChart:{
+Object subgraph:{
   title:"Stoch RSI",
   name:"stochRSI",
   height: 200,
