@@ -124,4 +124,14 @@ Object dataset:{
 - `type` : One of a set of compatible D3 graph types
 - `name` : The name/identifier of the dataset
 - `range` : Array of min/max values ie. `[0,100]`, or for auto-scale set to `false`
+- `colors` : (optional) Colors to be selected by datapoints in the set by index
 
+### Datapoint Object
+
+``` javascript
+Object datapoint:{
+  result: 0,
+  date: {Object moment},
+  color: 0
+}
+```
