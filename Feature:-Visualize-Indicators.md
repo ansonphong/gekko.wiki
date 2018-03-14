@@ -97,7 +97,7 @@ The chart object has a data property inside of it, which looks like this:
 ``` javascript
 {
   primary:[{...Object dataset}], // contains indicators which are drawn on the main chart
-  subgraph:[{...Object subgraph}] // contains sub charts which are drawn below in lister order
+  subgraphs:[{...Object subgraph}] // contains sub charts which are drawn below in lister order
 }
 ```
 
@@ -118,7 +118,7 @@ Object dataset:{
   name:"histogram",
   range:[],
   colors:[],
-  data:[{...Object datapoint}]
+  datapoints:[{...Object datapoint}]
 }
 ```
 #### Properties
