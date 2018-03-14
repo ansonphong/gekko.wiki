@@ -85,7 +85,7 @@ The chart object has a data property inside of it, which looks like this:
 ``` javascript
 <chart>.data:{
   candles:{},
-  indicatorResults:{},
+  visualizations:{},
   report:{},
   roundtrips:{},
   trades:{}
@@ -93,7 +93,7 @@ The chart object has a data property inside of it, which looks like this:
 ```
 
 
-### IndicatorResults Object
+### Visualizations Object
 ``` javascript
 {
   main:[{...Object dataset}], // contains indicators which are drawn on the main chart
