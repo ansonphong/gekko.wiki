@@ -11,7 +11,7 @@ Create a feature to visualize market indicators which is robust enough so that:
 
 ## Implementation
 
-### Enable Visualize Indicator from Strategy
+### Enable Visualization from Strategy
 When adding an indicator inside a strategy, the visualization properties can be passed into the `addIndicator` method.
 
 ``` javascript
